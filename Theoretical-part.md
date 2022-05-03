@@ -40,15 +40,64 @@ We will be coming back and changing preferences as they need to be changed, so t
 But for now thats it on the setup.  
 
 ## Navigation
+
 I like teaching in a way where it doesnt "take practice" to fully get a feel for something.  
 For navigation its sadly not possible.  
 Just accept it and push through, im aware its crazy uncomfortable, i was the worst at it, its not even funny.  
 You just gotta get used to it.  
+(Navigation is "moving and looking around" by the way)
 
-Press and hold your **MouseWheel** and move your mouse around to rotate your view around the viewcenter.  
+### Basics
+
+Press and hold your **MouseWheel** and move your mouse around to rotate your view around the viewcenter (ill explain whats viewcenter in a bit).  
 Which is right now in the same spot as the default cube.  
 This type of movement is called "Orbiting" in the 3D modeling world.  
 Here's how that should look like:  
 
-![u4dBBl5cmv](https://user-images.githubusercontent.com/48511343/166496116-1021365f-92c0-4a4f-ad31-21717e402443.gif)
+![Orbiting Gif](https://user-images.githubusercontent.com/48511343/166496116-1021365f-92c0-4a4f-ad31-21717e402443.gif)
 
+Now hold **Shift** and **MouseWheel** together and move your mouse. That will be moving your view and viewcenter (ill explain whats viewcenter in a bit).  
+This type of movement is called "Panning".  
+Here's how that should look like:
+
+![Panning Gif](https://user-images.githubusercontent.com/48511343/166499931-b9de4cce-64b8-4107-87a7-84c41f541e12.gif)
+
+Now scroll the **MouseWheel Up or Down** for zooming in and out of your viewcenter (ill explain whats viewcenter in a bit).
+This is called... "Zooming". Nothing to overcomplicate here :D  
+Here's how zooming in and out looks like in case its not obvious:  
+
+![Zooming Gif](https://user-images.githubusercontent.com/48511343/166503480-ff4d20cc-df06-4764-9ee0-7e4a45491c7c.gif)
+
+### Viewcenter
+
+So lets finally learn whats Viewcenter.  
+To feel its presense a bit more first pan your camera away from the default cube somewhere.  
+And then try orbiting it around.  
+You should notice that your camera doesnt orbit around the cube anymore, it orbits around some invisible point in space.  
+Let me show you what that looks like:
+
+![Viewcenter demo](https://user-images.githubusercontent.com/48511343/166505132-47e33724-46eb-4e5b-bee1-6ea8c7279668.gif)
+
+That invisible point is called Viewcenter.  
+You always orbit around it (unless you change the preferences).  
+And you always zoom into it, and you can not zoom in past it, your zooming will just slow down and stop if you try to.  
+Here's me trying to zoom in as far as i can and viewcenter not letting me:  
+(I have purposefully moved it into a spot where it would be obvious that the zooming stops)  
+(Im scrolling the wheel up nonstop during the entire gif)
+
+![Zoom stopping](https://user-images.githubusercontent.com/48511343/166505487-dbd68b24-e45e-445a-8de8-3831913ac280.gif)
+
+So what do we do? the answer is simple. Move the viewcenter where we want it to be.  
+This is kind of obscure and "advanced" but i think it will be benefitial to learn it right away. It makes navigation easier.  
+To move the viewcenter press **Alt+Middlemouse** on any point of your model that you would like to move your viewcenter to.  
+Since we just have the cube lets click one of its corners with **Alt+Middlemouse** to move the viewcenter to that corner.  
+You should now zoom in and out and orbit around that corner you clicked.  
+Here's what that looks like:
+
+![Alt+MMB](https://user-images.githubusercontent.com/48511343/166506423-66937d65-99c4-469b-a08f-3c215903f2d4.gif)
+ 
+That should be it on navigation. 
+
+## Basic objectmode tools
+
+**Here i will explain how to move
