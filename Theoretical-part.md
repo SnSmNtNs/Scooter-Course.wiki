@@ -35,4 +35,8 @@ Images to not allow you to get lost:
 ![image](https://user-images.githubusercontent.com/48511343/166474941-4cbcbc33-69f8-4bbc-9f2c-770dcf89492f.png)
 ![image](https://user-images.githubusercontent.com/48511343/166476018-ccad049c-1c8f-4ab9-bae7-3840e5994301.png)
 
-**Next ima show you how to navigate.**
+Done. Thats the initial setup done.  
+We will be coming back and changing preferences as they need to be changed, so that i can properly explain why we do the changes that we do.  
+But for now thats it on the setup.  
+## Navigation
+https://user-images.githubusercontent.com/48511343/166491823-3ab52350-55a5-4e8d-956f-4cd1505eef74.mp4
