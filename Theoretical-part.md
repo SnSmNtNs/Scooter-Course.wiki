@@ -100,4 +100,5 @@ That should be it on navigation.
 
 ## Basic objectmode tools
 
-**Here i will explain how to move
+**Here i will explain how to move, rotate, scale, add, and delete objects, what are objects roghly, whats outliner, whats a transform.**
+**Im also going to be saying that lingo sux but thats how people speak in 3d so thats how i will teach etc.**
