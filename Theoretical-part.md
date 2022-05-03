@@ -50,8 +50,7 @@ You just gotta get used to it.
 
 ### Basics
 
-Press and hold your **MouseWheel** and move your mouse around to rotate your view around the viewcenter (ill explain whats viewcenter in a bit).  
-Which is right now in the same spot as the default cube.  
+Press and hold your **MouseWheel** and move your mouse around to rotate your view around the viewcenter (ill explain whats viewcenter in a bit), which is right now in the same spot as the default cube.  
 This type of movement is called "Orbiting" in the 3D modeling world.  
 Here's how that should look like:  
 
