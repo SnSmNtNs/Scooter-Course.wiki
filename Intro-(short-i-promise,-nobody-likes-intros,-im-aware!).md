@@ -29,8 +29,9 @@ It will probably get involved. Ask me any questions. its the hardest most daunti
 _im gonna try to balance that, cuz it can get obnoxious very quickly. Ask me if you want another approach for something, and we can get it added in_  
 
 ## Where to find me
-**Here's my Discord. All the questions should go there:** https://discord.gg/MXVWjuZ
+**Here's my Discord. All the questions about the course should go there:** https://discord.gg/MXVWjuZ
 
 ## End of the intro
-**I HOPE I FOLLOW THROUGH ON ALL OF THIS. I'M LAZY AS HELL, DONT HAVE HIGH HOPES FOR ME PLEASE! :D**  
+**I HOPE I FOLLOW THROUGH ON ALL OF THIS. I'M LAZY AS HELL. DONT HAVE HIGH HOPES FOR ME PLEASE! :D**
+
 Done. Intro finished. Told you it was gonna be short.
