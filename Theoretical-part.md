@@ -4,8 +4,7 @@ I don's like the tutorials that start with how to install blender.
 Guess what im gonna show you how to do.  
 
 Go to: https://www.blender.org/download/  
-Press this:
-
+Press this:  
 ![image](https://user-images.githubusercontent.com/48511343/166470770-cf61e98f-8845-49f2-ab19-6eab6941a2e3.png)
 
 Find the file you got and launch it.  
