@@ -38,5 +38,7 @@ Images to not allow you to get lost:
 Done. Thats the initial setup done.  
 We will be coming back and changing preferences as they need to be changed, so that i can properly explain why we do the changes that we do.  
 But for now thats it on the setup.  
+
 ## Navigation
-https://user-images.githubusercontent.com/48511343/166491823-3ab52350-55a5-4e8d-956f-4cd1505eef74.mp4
+
+https://user-images.githubusercontent.com/48511343/166492580-8e5f8e24-d007-4ecc-a325-87c4ae775bf2.mp4
