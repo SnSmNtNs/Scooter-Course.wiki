@@ -19,7 +19,8 @@ My personal preference is weird though, i have those changed because i got used 
 
 I'm gonna be explaining everything assuming you only changed the settings i told you to change.  
 But to change something you need to first know where the settings are hiding.  
-Lets first close that initial square window (its called "Splash Screen" by the way). To do that just click somewhere outside of that window (which i outlined blue to be clear):
+Lets first close that initial square window (its called "Splash Screen" by the way).  
+To do that just click somewhere outside of that window (which i outlined blue to be clear):
 
 ![image](https://user-images.githubusercontent.com/48511343/166473835-a137094b-28e3-48a4-aa2e-4a8de535198b.png)
 
