@@ -15,7 +15,7 @@ This is gonna be an absolute-beginner-never-touched-3d-before course, but im goi
 _I cant teach you if you dont want to learn. Learning is hard. Especially Blender._
 
 2. You're gonna ask me about stuff you dont understand.  
-_This will both help you understand stuff that is not clear from the course and help me explain it in a clearer way in the course._  
+_This will both help you understand stuff that is not clear to you and help me fix my course to be clearer._  
 _Win-win._
 
 ## The Plan
