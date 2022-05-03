@@ -7,15 +7,15 @@ Go to: https://www.blender.org/download/
 Press this:  
 ![image](https://user-images.githubusercontent.com/48511343/166470770-cf61e98f-8845-49f2-ab19-6eab6941a2e3.png)
 
-Find the file you got and launch it.  
+Find the file in whatever folder you downloaded it into and launch it.  
 Install like any other software. You're done.  
 
 ## Initial Setup
 
 When you open blender for the first time you get a small square window in the middle of the screen.  
-Its unique when you're **First** starting blender. You dont need to change anything there.  
+Its unique when you're **FIRST** starting blender. You dont need to change anything there.  
 Its some initial settings you just cant be familiar with if you're just starting out.  
-My personal preference is weird though, because i got used to an older version of blender where these settings were different by default. 
+My personal preference is weird though, i have those changed because i got used to an older version of Blender where these settings were different by default. 
 
 I'm gonna be explaining everything assuming you only changed the settings i told you to change.  
 But to change something you need to first know where the settings are hiding.  
