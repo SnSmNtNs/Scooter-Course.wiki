@@ -30,7 +30,7 @@ We're gonna disable autosaving of our settings basically.
 To do that go to Edit-Preferences-"Three-horisontal-Lines" and turn off the Auto-Save Preferences.  
 (Preferences = Settings by the way)  
 The "Save Preferences" button will appear. Press that and you're done.  
-Whenever there is a "/*" Symbol on that button it means that you have some unsaved preferences.  
+Whenever there is a "*" Symbol on that button it means that you have some unsaved preferences.  
 Images to not allow you to get lost:  
 
 ![image](https://user-images.githubusercontent.com/48511343/166474941-4cbcbc33-69f8-4bbc-9f2c-770dcf89492f.png)
