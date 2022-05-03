@@ -35,3 +35,4 @@ Images to not allow you to get lost:
 ![image](https://user-images.githubusercontent.com/48511343/166474941-4cbcbc33-69f8-4bbc-9f2c-770dcf89492f.png)
 ![image](https://user-images.githubusercontent.com/48511343/166476018-ccad049c-1c8f-4ab9-bae7-3840e5994301.png)
 
+**Next ima show you how to navigate.**
