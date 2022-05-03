@@ -26,7 +26,8 @@ Lets first close that initial square window (its called "Splash Screen" by the w
 Now lets go change a setting.  
 The change that i want you to make will allow you to mess with the settings in any way you want knowing that if you restart Blender it will be back to normal.  
 We're gonna disable autosaving of our settings basically.  
-To do that go to Edit-Preferences-"Three-horisontal-Lines" and turn off the Auto-Save Preferences. (Preferences = Settings by the way)  
+To do that go to Edit-Preferences-"Three-horisontal-Lines" and turn off the Auto-Save Preferences.  
+(Preferences = Settings by the way)  
 The "Save Preferences" button will appear. Press that and you're done.  
 Whenever there is a "/*" Symbol on that button it means that you have some unsaved preferences.  
 Images to not allow you to get lost:  
