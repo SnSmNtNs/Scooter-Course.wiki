@@ -40,5 +40,15 @@ We will be coming back and changing preferences as they need to be changed, so t
 But for now thats it on the setup.  
 
 ## Navigation
+I like teaching in a way where it doesnt "take practice" to fully get a feel for something.  
+For navigation its sadly not possible.  
+Just accept it and push through, im aware its crazy uncomfortable, i was the worst at it, its not even funny.  
+You just gotta get used to it.  
 
-!(https://user-images.githubusercontent.com/48511343/166492580-8e5f8e24-d007-4ecc-a325-87c4ae775bf2.mp4)
+Press and hold your **MouseWheel** and move your mouse around to rotate your view around the viewcenter.  
+Which is right now in the same spot as the default cube.  
+This type of movement is called "Orbiting" in the 3D modeling world.  
+Here's how that should look like:  
+
+![u4dBBl5cmv](https://user-images.githubusercontent.com/48511343/166496116-1021365f-92c0-4a4f-ad31-21717e402443.gif)
+
