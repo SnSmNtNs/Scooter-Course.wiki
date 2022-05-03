@@ -18,7 +18,7 @@ _I cant teach you if you dont want to learn. Learning is hard. Especially Blende
 _This will both help you understand stuff that is not clear from the course and help me explain it in a clearer way in the course._  
 _Win-win._
 
-## The Plan:
+## The Plan
 
 * There will be a theoretical part.  
 * The scooter modeling will start with planning and blocking out.  
@@ -29,7 +29,7 @@ It will probably get involved. Ask me any questions. its the hardest most daunti
 _im gonna try to balance that, cuz it can get obnoxious very quickly. Ask me if you want another approach for something, and we can get it added in_  
 
 ## Where to find me
-**Here's my Discord. All the questions about the course should go there:** https://discord.gg/MXVWjuZ
+**Here's my Discord. All the questions about the course should go here:** https://discord.gg/MXVWjuZ
 
 ## End of the intro
 **I HOPE I FOLLOW THROUGH ON ALL OF THIS. I'M LAZY AS HELL. DONT HAVE HIGH HOPES FOR ME PLEASE! :D**
