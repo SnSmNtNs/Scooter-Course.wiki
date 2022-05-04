@@ -110,7 +110,7 @@ Here's what that looks like:
  
 That should be it on navigation. 
 
-## Basic objectmode tools
+## Basic Objectmode Tools
 
 In Blender we have different modes for different needs. By default Blender has Objectmode enabled.  
 In this mode we can add, delete and manipulate our objects.  
@@ -259,4 +259,6 @@ So homework walkthroughs will be recorded and uploaded here, and will look like 
 
 ### (Walkthrough) Homework1. Snowman:
 
-## Basic Editmode tools
+## Basic Editmode Tools
+
+** NOTE TO SELF: start this section with modeswitching, All demos on a torus!**
