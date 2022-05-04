@@ -68,6 +68,21 @@ Here's how zooming in and out looks like in case its not obvious:
 
 ![Zooming Gif](https://user-images.githubusercontent.com/48511343/166503480-ff4d20cc-df06-4764-9ee0-7e4a45491c7c.gif)
 
+Another useful navigation option we have is orthographic views. Those are very useful when you need to look at your object straight on from one particular side.  
+I have added a monkey to show this functionality because a cube looks the same from all 6 sides.  
+
+You can press:  
+**Numpad1** for front view,  
+**Numpad3** for right fiew,  
+**Numpad7** for top view.
+
+Here's what that looks like:
+
+
+[Gif]
+
+
+
 ### Viewcenter
 
 So lets finally learn whats Viewcenter.  
@@ -99,6 +114,50 @@ Here's what that looks like:
 That should be it on navigation. 
 
 ## Basic objectmode tools
+
+In Blender we have different modes for different needs. By default Blender has Objectmode enabled.  
+In this mode we can add, delete and manipulate our objects.  
+This is what we're going to learn.
+
+### Transforms
+
+I will explain what "Transform" means in a moment.  
+Lets first learn how to manipulate our objects.  
+
+In the default blender scene you have 3 objects. A cube, a pointlight and a camera.  
+
+
+
+[Screenshot]
+
+
+
+Lets use those to figure out selecting.  
+
+Leftclick any object to select it.
+The outlines of it should become orange.  
+
+
+[Screenshot]
+
+
+If you want to select multiple objects you just **Shift+leftclick** other objects to add them to your selection.  
+You can also leftclick and drag over objects to "Box select" them all. Just like icons on your desktop or files in a folder.
+
+
+[Screenshot]
+
+
+Now lets try moving.  
+Select the cube and press G to start moving it (G for Grab).  
+Now if you move your mouse you will see that the cube moves too.  **Leftclick** to confirm, **Esc** to cancel the movement.  
+
+
+[Gif]
+
+
+If you mess with it for a while you will notice that its pretty uncomfortable to use. Because you cant really tell how the cube is moving in 3d space exactly.  
+If you look at the top right of your 3D viewport you will see the axes of the world. We can lock our movement to one of those axes
 
 **Here i will explain how to move, rotate, scale, add, and delete objects, what are objects roghly, whats outliner, whats a transform.**
 **Im also going to be saying that lingo sux but thats how people speak in 3d so thats how i will teach etc.**
