@@ -78,10 +78,7 @@ You can press:
 
 Here's what that looks like:
 
-
-[Gif]
-
-
+![Ortho Views Gif](https://user-images.githubusercontent.com/48511343/166719376-0b4a25f0-d7ea-4325-82ce-3014791da974.gif)
 
 ### Viewcenter
 
@@ -126,47 +123,41 @@ Lets first learn how to manipulate our objects.
 
 In the default blender scene you have 3 objects. A cube, a pointlight and a camera.  
 
-
-
-[Screenshot]
-
-
+![image](https://user-images.githubusercontent.com/48511343/166719726-20ed0983-d048-40ea-99dd-a50a32db293f.png)
 
 Lets use those to figure out selecting.  
 
 Leftclick any object to select it.
 The outlines of it should become orange.  
 
-
-[Screenshot]
-
+![image](https://user-images.githubusercontent.com/48511343/166719894-20f3b49d-0878-40dc-82d6-714c4dd88227.png)
 
 If you want to select multiple objects you just **Shift+leftclick** other objects to add them to your selection.  
 You can also leftclick and drag over objects to "Box select" them all. Just like icons on your desktop or files in a folder.
 
-
-[Screenshot]
-
+![image](https://user-images.githubusercontent.com/48511343/166720052-89d01f6c-a888-4ee3-abd4-03669ff0c21d.png)
 
 Now lets try moving.  
 Select the cube and press **G** to start moving it (G for Grab).  
 Now if you move your mouse you will see that the cube moves too.  **Leftclick** to confirm, **Esc** to cancel the movement.  
 
-
-[Gif]
-
+![Moving the cube Gif](https://user-images.githubusercontent.com/48511343/166720309-e6be593f-a948-48a5-8f1b-0ceaed1a6e50.gif)
 
 If you mess with it for a while you will notice that its pretty uncomfortable to use. Because you cant really tell how the cube is moving in 3d space exactly.  
-If you look at the top right of your 3D viewport you will see the axes of the world. We can lock our movement to those axes to get more control.  
-The axes are called X, Y and Z ofcourse by the way.  
+If you look at the top right of your 3D viewport you will see the gizmo representing the axes of the 3D space.  
+The axes are called X, Y and Z ofcourse.  
+Also notice the red and green lines in your 3D Viewport, those represent X and Y axes, and the Z is supposed to be blue but is hidden by default.  
+On this image im pointing to the gizmo and both lines:  
+
+![image](https://user-images.githubusercontent.com/48511343/166733930-7a766ed2-552a-4ea8-829e-356133c4d074.png)
+
+We can lock our movement to those axes to get more control.  
 Lets try moving our cube up and down, which means along the Z axis.  
 Press **G then Z** and move your mouse.  
 You will now see that your cube is only moving up and down.  
 Here's what that looks like.  
 
-
-[Gif]
-
+![Moving up and down on the Z Gif](https://user-images.githubusercontent.com/48511343/166720703-3354e06d-5784-419f-87e1-948fb899fe79.gif)
 
 Ofcourse you can press **G X** and **G Y** for restricting the movement to just X or Y axes.  
 
@@ -176,9 +167,7 @@ So say for example we dont want to move on the Z, but want to move on the other 
 That would be **G then Shift+Z**.  
 Here's what that looks like:
 
-
-[GIF]
-
+![Shift+Z Gif](https://user-images.githubusercontent.com/48511343/166727944-ade8de65-7b9b-475f-b65e-daf6c0eb3613.gif)
 
 Ofcourse **G Shift+X**, and **G Shift+Y** work the same.
 
@@ -193,11 +182,16 @@ Want to scale on the Z? **S then Z**.
 Want to scale on everything but Y? **S then Shift+Y**.  
 One small exception is with rotating. **RX**, **RY**, and **RZ** are the same exact things as **R Shift+X**, **R Shift+Y** and **R Shift+Z**.  
 
-Another thing you can do is enter exact numbers as youre moving, rotating and scaling.  
+What you can also do is enter exact numbers as youre moving, rotating and scaling.  
 If you press **G X 5 Leftclick (or Enter, same thing)** for example, your object will move 5 units on the X axis (type -5 to move in the other direction). The default cube is 2 by 2 by 2 units for reference. One unit is one meter by default.  
 If you press **S X 2 Enter** your object will become 2 times as big on the X axis.  
 If you press **R X 30 Enter** your object will rotate 30 degrees around the X axis.  
-All the other combinations of axes and operations also work ofcourse.
+All the other combinations of axes and operations also work ofcourse.  
+You can enter those numbers either after pressing a shortcut or in the so called N-panel.  
+Press **N** to open it and search for the Transform settings in the Item tab.
+On this screenshot outlined Yellow you can see the same numbers we were just changing with shortcuts.
+
+![image](https://user-images.githubusercontent.com/48511343/166726819-011758da-84e7-4eb7-b562-12f688514a6c.png)
 
 So finally whats a Transform of an object? A Transform is a combination of object's location, rotation and scale. All 3 parameters together are called Transform.  
 And how to change each of them you have just learned.
@@ -207,25 +201,20 @@ And how to change each of them you have just learned.
 To Delete an object you need to select it and press **X**.  
 A small window will pop up asking you to confirm your action and once you confirm the object will be deleted.  
 
-
-[Screenshot]
-
+![image](https://user-images.githubusercontent.com/48511343/166728982-f426751a-74fc-4486-9c02-28fb305478f5.png)
 
 You can also delete with **Delete**.  
 
-To create (in Blender we call it Adding) objects you press **Shift+A** (A for Add, Shift for.... Remember its Shift).  
+To create (in Blender we call it Adding) objects you press **Shift+A** (A for Add, Shift for... Remember its Shift).  
 Once you do you will get a popup menu where you can choose what object you would like to add.  
 It should look something like this:
 
-
-[Screenshot]
-
+![image](https://user-images.githubusercontent.com/48511343/166729463-2784629a-8df5-4294-92c6-7df3f4e99397.png)
 
 Our cube is a mesh. And if you tried deleting it and now want it back you can find it in the mesh tab of the Add object menu (**Shift+A**, Mesh, Cube)
 Here's a gif of me adding a cube:
 
-
-[Gif]
+![mjGv0Kbf13](https://user-images.githubusercontent.com/48511343/166729679-3df19438-ab51-4b2e-b9c9-46ae86225145.gif)
 
 
 One last thing i want to teach is duplicating objects.  
@@ -236,12 +225,11 @@ Which does 2 things:
 2. And then itinstantly puts you in the Move mode.  
 
 All with one shortcut. So now if you move your mouse the duplicate will move with it, like it would with our regular **G** shortcut. You can press **X**, **Y**, **Z**, **Shift+X**, **Shift+Y** and **Shift+Z** like usual too.  
-Lets try duplicating our cube and moving it straight up on the Z right away. For that i select the cube and press **Shift+D then Z**.  
+Lets try duplicating our cube and moving it straight up on the Z right away.  
+For that i select the cube and press **Shift+D then Z**.  
 Here's what that looks like:
 
-
-[Gif]
-
+![Duplicating Gif](https://user-images.githubusercontent.com/48511343/166730421-8cf64a81-680d-450b-a508-f67164c0791d.gif)
 
 This idea of a 2 in 1 command is important to understand because of how you cancel those commands.
 
@@ -264,8 +252,7 @@ So now your homework. Lets call this assignment "Homework1. Snowman".
 Its a part of an education program for 1 on 1 mentoring im working on, your task is to do a model of a snowman.  
 It should look something like this:  
 
-[Screenshot]
-
+![image](https://user-images.githubusercontent.com/48511343/166731460-020f1969-ba74-41a9-a930-3fa82f376287.png)
 
 This thing (github) cant embed videos, but it has a player.  
 So homework walkthroughs will be recorded and uploaded here, and will look like a bunch of links to videos for you to watch.  
