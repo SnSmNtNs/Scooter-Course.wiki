@@ -246,10 +246,10 @@ So full "i wanna duplicate this... Wait no, i change my mind!" Situation goes li
 A bit annoying, i get it, but i didnt know that when i was starting out. Imagine how many doubling objects i had in my first projects.  
 At least now you know this can happen.
 
-### Homework1. Snowman
+### Homework 1. Snowman
 
-So now your homework. Lets call this assignment "Homework1. Snowman".  
-Its a part of an education program for 1 on 1 mentoring im working on, your task is to do a model of a snowman.  
+So now your homework.  
+Its a part of an education program for 1 on 1 mentoring im working on, your assignment is to do a model of a snowman.  
 It should look something like this:  
 
 ![image](https://user-images.githubusercontent.com/48511343/166742944-ab8cae41-edfb-4080-a5bf-a9585802ffbc.png)
@@ -257,7 +257,17 @@ It should look something like this:
 This thing (github) cant embed videos, but it has a player.  
 So homework walkthroughs will be recorded and uploaded here, and will look like a bunch of links to videos for you to watch.  
 
-### (Walkthrough) Homework1. Snowman:
+I will try my best to not give you assignments where you have to do something that i have not explained yet.  
+So i ofcourse, like any teacher, encourage you to try the homework for yourself first.  
+The walkthroughs are only there to help you overcome any deadends that you may face while trying to do the assignment.  
+Thats how you not fall into the "i can follow and understand tutorials, but whenever im doing something on my own i just cant do it" trap.  
+
+You can even turn in your homework to me on Discord if you want to.  
+Just send an image and a .blend file named "Homework 1. Snowman" or whatever the name and the number any further assignments will have.  
+If i spot any mistakes i will tell you what they are and explain how you can fix those.  
+Please send it in the #scooter-homework channel on my server though, not in DMs, because me noticing something in your work and explaining how to fix it could help someone else who might read our conversation! =)    
+
+### (Walkthrough) Homework 1. Snowman:
 
 Here are the videos:  
 
