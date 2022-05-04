@@ -18,7 +18,7 @@ Its some initial settings you just cant be familiar with if you're just starting
 My personal preference is weird though, i have those changed because i got used to an older version of Blender where these settings were different by default. 
 
 I'm gonna be explaining everything assuming you only changed the settings i told you to change.  
-But to change something you need to first know where the settings are hiding.  
+But to change something you need to first know where the settings are hiding. Ill show you that right now.  
 Lets first close that initial square window (its called "Splash Screen" by the way).  
 To do that just click somewhere outside of that window (which i outlined blue to be clear):
 
