@@ -252,12 +252,21 @@ So now your homework. Lets call this assignment "Homework1. Snowman".
 Its a part of an education program for 1 on 1 mentoring im working on, your task is to do a model of a snowman.  
 It should look something like this:  
 
-![image](https://user-images.githubusercontent.com/48511343/166731460-020f1969-ba74-41a9-a930-3fa82f376287.png)
+![image](https://user-images.githubusercontent.com/48511343/166742944-ab8cae41-edfb-4080-a5bf-a9585802ffbc.png)
 
 This thing (github) cant embed videos, but it has a player.  
 So homework walkthroughs will be recorded and uploaded here, and will look like a bunch of links to videos for you to watch.  
 
 ### (Walkthrough) Homework1. Snowman:
+
+Here are the videos:  
+
+Part 1: https://user-images.githubusercontent.com/48511343/166741094-1ead9a66-41bc-48f9-90e2-f61ae6a3e04f.mp4  
+Part 2: https://user-images.githubusercontent.com/48511343/166741623-6bd54e2d-ae2f-4314-a465-d94ed806581f.mp4  
+Part 3: https://user-images.githubusercontent.com/48511343/166741805-c9000a22-c9b9-40e6-b36f-495fb6839c69.mp4  
+Part 4: https://user-images.githubusercontent.com/48511343/166742341-ad3dd1cd-1031-4df2-9fb9-1107de42c83a.mp4  
+Part 5: https://user-images.githubusercontent.com/48511343/166742560-c8bddfde-87d8-48ce-b66f-04874d00b55d.mp4  
+Part 6: https://user-images.githubusercontent.com/48511343/166742807-5c9ffdde-2313-438f-ba0e-7d8b905ca6f4.mp4
 
 ## Basic Editmode Tools
 
