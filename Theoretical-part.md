@@ -157,7 +157,42 @@ Now if you move your mouse you will see that the cube moves too.  **Leftclick** 
 
 
 If you mess with it for a while you will notice that its pretty uncomfortable to use. Because you cant really tell how the cube is moving in 3d space exactly.  
-If you look at the top right of your 3D viewport you will see the axes of the world. We can lock our movement to one of those axes
+If you look at the top right of your 3D viewport you will see the axes of the world. We can lock our movement to those axes to get more control.  
+The axes are called X, Y and Z ofcourse by the way.  
+Lets try moving our cube up and down, which means along the Z axis.  
+Press G then Z and move your mouse.  
+You will now see that your cube is only moving up and down.  
+Here's what that looks like.  
+
+
+[Gif]
+
+
+Ofcourse you can press G X and G Y for restricting the movement to just X or Y axes.  
+
+Another way you can restrict the movement is by not allowing the object to move on one of the 3 axes.  So for example it cant move along the Z but can move along X and Y.  
+This will become useful whenever you want to slide something along a flat table surface for example.  
+So say for example we dont want to move on the Z, but want to move on the other axes.  
+That would be G then Shift+Z.  
+Here's what that looks like:
+
+
+[GIF]
+
+
+Ofcourse G Shift+X, and G Shift+Y work the same.
+
+Now that you know how to move, you can apply this knowledge to rotating and scaling.  
+
+R to rotate.  
+S to Scale.  
+
+The rest is exactly the same. Want to rotate around the X? R then X.  
+Want to scale on the Z? S then Z.  
+Want to scale on everything but Y? S then Shift+Y.  
+One small exception is with rotating. RX, RY, and RZ are the same exact things as R Shift+X, R Shift+Y and R Shift+Z.  
+
+So finally whats a Transform of an object? A Transform is a combination of object's location, rotation and scale. All 3 parameters together are called Transform.
 
 **Here i will explain how to move, rotate, scale, add, and delete objects, what are objects roghly, whats outliner, whats a transform.**
 **Im also going to be saying that lingo sux but thats how people speak in 3d so thats how i will teach etc.**
