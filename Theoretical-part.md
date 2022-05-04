@@ -149,7 +149,7 @@ You can also leftclick and drag over objects to "Box select" them all. Just like
 
 
 Now lets try moving.  
-Select the cube and press G to start moving it (G for Grab).  
+Select the cube and press **G** to start moving it (G for Grab).  
 Now if you move your mouse you will see that the cube moves too.  **Leftclick** to confirm, **Esc** to cancel the movement.  
 
 
@@ -160,7 +160,7 @@ If you mess with it for a while you will notice that its pretty uncomfortable to
 If you look at the top right of your 3D viewport you will see the axes of the world. We can lock our movement to those axes to get more control.  
 The axes are called X, Y and Z ofcourse by the way.  
 Lets try moving our cube up and down, which means along the Z axis.  
-Press G then Z and move your mouse.  
+Press **G then Z** and move your mouse.  
 You will now see that your cube is only moving up and down.  
 Here's what that looks like.  
 
@@ -168,31 +168,107 @@ Here's what that looks like.
 [Gif]
 
 
-Ofcourse you can press G X and G Y for restricting the movement to just X or Y axes.  
+Ofcourse you can press **G X** and **G Y** for restricting the movement to just X or Y axes.  
 
 Another way you can restrict the movement is by not allowing the object to move on one of the 3 axes.  So for example it cant move along the Z but can move along X and Y.  
 This will become useful whenever you want to slide something along a flat table surface for example.  
 So say for example we dont want to move on the Z, but want to move on the other axes.  
-That would be G then Shift+Z.  
+That would be **G then Shift+Z**.  
 Here's what that looks like:
 
 
 [GIF]
 
 
-Ofcourse G Shift+X, and G Shift+Y work the same.
+Ofcourse **G Shift+X**, and **G Shift+Y** work the same.
 
 Now that you know how to move, you can apply this knowledge to rotating and scaling.  
 
-R to rotate.  
-S to Scale.  
+**R** to rotate.  
+**S** to Scale.  
 
-The rest is exactly the same. Want to rotate around the X? R then X.  
-Want to scale on the Z? S then Z.  
-Want to scale on everything but Y? S then Shift+Y.  
-One small exception is with rotating. RX, RY, and RZ are the same exact things as R Shift+X, R Shift+Y and R Shift+Z.  
+The rest is exactly the same.  
+Want to rotate around the X? **R then X**.  
+Want to scale on the Z? **S then Z**.  
+Want to scale on everything but Y? **S then Shift+Y**.  
+One small exception is with rotating. **RX**, **RY**, and **RZ** are the same exact things as **R Shift+X**, **R Shift+Y** and **R Shift+Z**.  
 
-So finally whats a Transform of an object? A Transform is a combination of object's location, rotation and scale. All 3 parameters together are called Transform.
+Another thing you can do is enter exact numbers as youre moving, rotating and scaling.  
+If you press **G X 5 Leftclick (or Enter, same thing)** for example, your object will move 5 units on the X axis (type -5 to move in the other direction). The default cube is 2 by 2 by 2 units for reference. One unit is one meter by default.  
+If you press **S X 2 Enter** your object will become 2 times as big on the X axis.  
+If you press **R X 30 Enter** your object will rotate 30 degrees around the X axis.  
+All the other combinations of axes and operations also work ofcourse.
 
-**Here i will explain how to move, rotate, scale, add, and delete objects, what are objects roghly, whats outliner, whats a transform.**
-**Im also going to be saying that lingo sux but thats how people speak in 3d so thats how i will teach etc.**
+So finally whats a Transform of an object? A Transform is a combination of object's location, rotation and scale. All 3 parameters together are called Transform.  
+And how to change each of them you have just learned.
+
+### Deleting, adding and duplicating objects
+
+To Delete an object you need to select it and press **X**.  
+A small window will pop up asking you to confirm your action and once you confirm the object will be deleted.  
+
+
+[Screenshot]
+
+
+You can also delete with **Delete**.  
+
+To create (in Blender we call it Adding) objects you press **Shift+A** (A for Add, Shift for.... Remember its Shift).  
+Once you do you will get a popup menu where you can choose what object you would like to add.  
+It should look something like this:
+
+
+[Screenshot]
+
+
+Our cube is a mesh. And if you tried deleting it and now want it back you can find it in the mesh tab of the Add object menu (**Shift+A**, Mesh, Cube)
+Here's a gif of me adding a cube:
+
+
+[Gif]
+
+
+One last thing i want to teach is duplicating objects.  
+To duplicate an object you select it and Press **Shift+D**.  
+
+Which does 2 things:  
+1. It first copy/pastes (Duplicates) your object exactly where it was, so you have 2 objects one inside another.  
+2. And then itinstantly puts you in the Move mode.  
+
+All with one shortcut. So now if you move your mouse the duplicate will move with it, like it would with our regular **G** shortcut. You can press **X**, **Y**, **Z**, **Shift+X**, **Shift+Y** and **Shift+Z** like usual too.  
+Lets try duplicating our cube and moving it straight up on the Z right away. For that i select the cube and press **Shift+D then Z**.  
+Here's what that looks like:
+
+
+[Gif]
+
+
+This idea of a 2 in 1 command is important to understand because of how you cancel those commands.
+
+Say you select a cube and press **Shift+D** because you want to duplicate it.  
+But then you change your mind and press **Esc** to cancel.  
+This only cancels the second part of the command, so the Move.
+The Duplicate stays intact, because it was already finished before putting you into the Move. So if you just press **Esc** you will be left with 2 objects inside of eachother (this is called Doubling in 3d. Here we would have "Double objects" for example).
+To cancel the Duplicate completely you need to press **Esc then Ctrl+Z**. Where **Esc** exits out of the Move, and **Ctrl+Z** (universal "Undo last action" shortcut) cancels the Duplicate.
+
+So full "i wanna duplicate this... Wait no, i change my mind!" Situation goes like this:  
+
+**Shift+D, Esc, Ctrl+Z**  
+
+A bit annoying, i get it, but i didnt know that when i was starting out. Imagine how many doubling objects i had in my first projects.  
+At least now you know this can happen.
+
+### Homework1. Snowman
+
+So now your homework. Lets call this assignment "Homework1. Snowman".  
+Its a part of an education program for 1 on 1 mentoring im working on, your task is to do a model of a snowman.  
+It should look something like this:  
+
+[Screenshot]
+
+
+This thing (github) cant embed videos, but it has a player.  
+So homework walkthroughs will be recorded and uploaded here, and will look like a bunch of links to videos for you to watch.  
+
+### (Walkthrough) Homework1. Snowman:
+
