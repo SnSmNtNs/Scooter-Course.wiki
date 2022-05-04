@@ -264,7 +264,7 @@ Thats how you not fall into the "i can follow and understand tutorials, but when
 
 You can even turn in your homework to me on Discord if you want to.  
 Just send an image and a .blend file named "Homework 1. Snowman" or whatever the name and the number any further assignments will have.  
-If i spot any mistakes i will tell you what they are and explain how you can fix those.  
+If i spot any mistakes i will tell you what they are and explain how you can fix them.  
 Please send it in the #scooter-homework channel on my server though, not in DMs, because me noticing something in your work and explaining how to fix it could help someone else who might read our conversation! =)    
 
 ### (Walkthrough) Homework 1. Snowman:
