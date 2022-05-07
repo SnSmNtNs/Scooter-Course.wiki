@@ -278,6 +278,90 @@ Part 4: https://user-images.githubusercontent.com/48511343/166742341-ad3dd1cd-10
 Part 5: https://user-images.githubusercontent.com/48511343/166742560-c8bddfde-87d8-48ce-b66f-04874d00b55d.mp4  
 Part 6: https://user-images.githubusercontent.com/48511343/166742807-5c9ffdde-2313-438f-ba0e-7d8b905ca6f4.mp4
 
-## Basic Editmode Tools
+## Editmode Basics
 
-** NOTE TO SELF: start this section with modeswitching, All demos on a torus!**
+So we've reached editmode. This is where the "Modeling" part happens.  
+In editmode you get in and actually manipulate the geometry of your object, making it into the shapes that you want.  
+
+
+### Switching to Editmode
+
+There are several ways to switch your mode to editmode.  
+It is such a common tool that it has its own shortcut.  
+To enter editmode you need to select an object you want to edit (lets select the cube for example) and press **Tab**.  
+Here's what that should look like:  
+
+![Editmode Tab Gif](https://user-images.githubusercontent.com/48511343/167247178-1deaae86-2609-4fcf-b2b3-6c5cdad1da27.gif)
+
+Thats the way everybody uses to enter editmode.  
+But there is also an entire dropdown full of modes in Blender.  
+Here it is:  
+
+![Modes Dropdown](https://user-images.githubusercontent.com/48511343/167247266-a1a11cc5-4786-485d-be1d-f02c99cd7314.png)
+### Geometry elements. Vertex, Edge, Face.
+
+The cube is not the best object for visualizing some of the tools that will be shown here.  
+So i will delete all of the objects i have and add a torus.  
+It has way more geometry for us to experiment with.  
+
+3D modeling uses alot of geometry terms.  
+So the pieces of geometry are named like you would expect:
+
+Vertices (i will most likely default to calling them "Verts", please keep that in mind):  
+![Verts](https://user-images.githubusercontent.com/48511343/167247488-f15b1321-b51b-4675-95ea-a56f1c29912f.png)
+
+Edges:  
+![Edges](https://user-images.githubusercontent.com/48511343/167247536-2c66afea-30bc-4c92-b97f-ff98320df3ea.png)
+
+Faces:  
+![Faces](https://user-images.githubusercontent.com/48511343/167247553-9278440c-c662-406c-970c-dfbee823ddb2.png)
+
+To switch what you want to select you can press one of these 3 buttons on the top left.
+They are left to right:
+
+*Vertex Select  
+*Edge Select  
+*Face Select  
+
+![Selection modes (vert edge face)](https://user-images.githubusercontent.com/48511343/167247655-1725402c-f3f5-431f-a9ee-ebcf23248003.png)
+
+You can enable multiple of those modes at the same time by Shift clicking them, but lets not do that to not get confused.  
+You can also press **1**, **2** or **3** on your keyboard (Not on the numpad, but on the number row) to switch between Vertselect, Edgeselect and Faceselect.  
+Thats what im used to and i recommend getting used to.  
+
+### Editmode Operations
+
+In editmode we can do all the things we have learned about for object mode.  
+Like moving, rotating, scaling, duplicating, deleting, adding.  
+Except we will be doing that with pieces of geometry, and not entire objects, like we used to in object mode.
+Though notice that you can not really rotate or scale a vertex, because its supposed to only represent the position in 3D space, so it doesnt have any scale or rotation.  
+Same selection rules work too. **Leftclick** to select, **Shift+Leftclick** to add to the existing selection.  
+
+Now lets figure out what new things we can do in Editmode.  
+Lets start with selection options that we get.  
+
+First of all, in both editmode and objectmode, you can press **A** to select all, and **Alt+A** to deselect all.  
+You will see me using that alot, so i had to explain how im doing it.  
+
+You can select the entire loop of vertices, edges and or faces with **Alt+select** (when i say "select" i mean leftclick. its that some people use rightclick to select, so im generalizing it to "select")  
+Here's what that looks like for Vertices, Edges and Faces:  
+
+![Loop Select](https://user-images.githubusercontent.com/48511343/167248655-f0f3a6f4-91a7-418b-8625-ace54d8bb960.gif)
+
+This is called Loop Selection.  
+If it seems weird and unpredictable which way it will select, its because where you click matters.  
+Think of it like this:  
+
+![Loopselect direction visualisation](https://user-images.githubusercontent.com/48511343/167248850-a7085dcd-b057-44b4-b0bf-a41a937042f1.png)
+
+Imagine that the face outlined blue has these regions. And depending on what region you click, the direction of the Loopselect will change.  
+Left and Right regions will result in a Horizontal loop, and Top and Bottom regions will result in a Vertical loop.  
+
+When Loopselecting edges its pretty clear how the selection will go, the direction is chosen according to the direction of the edge.  
+(Horizontal edge = horizontal direction, Vertical edge = vertical direction)
+
+And when Loopselecting vertices it is the rule as loopselecting edges.  Just click the edges even though you're in vertselect mode.  
+
+
+
+** NOTE TO SELF: start this section with modeswitching, All demos on a torus! F2 ADDON!!!!**
