@@ -357,7 +357,8 @@ Think of it like this:
 Imagine that the face outlined blue has these regions. And depending on what region you click, the direction of the Loopselect will change.  
 Left and Right regions will result in a Horizontal loop, and Top and Bottom regions will result in a Vertical loop.  
 
-When Loopselecting edges its pretty clear how the selection will go, the direction is chosen according to the direction of the edge.  
+When Loopselecting edges its pretty clear how the selection will go.
+The direction is chosen according to the direction of the edge.  
 (Horizontal edge = horizontal direction, Vertical edge = vertical direction)
 
 And when Loopselecting vertices it is the rule as loopselecting edges.  Just click the edges even though you're in vertselect mode.  
