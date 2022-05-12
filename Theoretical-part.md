@@ -391,7 +391,7 @@ No need to overthink it.
 [GIF]
 
 Then very close to extruding is another operation called Inset.  
-What it doea is it offsets the edges of whatever faces you're insetting to the inside an equal distance.  
+What it does is it offsets the edges of whatever faces you're insetting to the inside an equal distance.  
 To do an inset select faces you want to inset and press **I**.  
 Here's what that looks like:  
 
