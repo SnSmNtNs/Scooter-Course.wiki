@@ -297,7 +297,8 @@ Thats the way everybody uses to enter editmode.
 But there is also an entire dropdown full of modes in Blender.  
 Here it is:  
 
-![Modes Dropdown](https://user-images.githubusercontent.com/48511343/167247266-a1a11cc5-4786-485d-be1d-f02c99cd7314.png)
+![Modes Dropdown](https://user-images.githubusercontent.com/48511343/167247266-a1a11cc5-4786-485d-be1d-f02c99cd7314.png)  
+
 ### Geometry elements. Vertex, Edge, Face.
 
 The cube is not the best object for visualizing some of the tools that will be shown here.  
@@ -363,6 +364,49 @@ The direction is chosen according to the direction of the edge.
 
 And when Loopselecting vertices it is the rule as loopselecting edges.  Just click the edges even though you're in vertselect mode.  
 
+Another way to select is Pick shortest path selection.  
+If you select a piece of geometry, then **Ctrl+select** some other piece of geometry, blender will select all the geometry between the two pieces that you have selected. 
+It will do that in using the shortest path from piece one to piece two.  
+Shortest path in this case doesnt mean anything related to distance, it means "least amount of pieces of geometry".  
+Here's what that selection option looks like:  
 
+[GIF]
 
-** NOTE TO SELF: start this section with modeswitching, All demos on a torus! F2 ADDON!!!!**
+Another way to select is selecting a rectangular area on a grid of faces (polygons).
+To do that select a piece of geometry (usually a face) that should represent the first corner, and **Ctrl+Shift+select** the diagonally oposite corner to the one you have selected first.  
+That will select a rectangular area inside the two corners you've specified.  
+This is very rarely shown in tutorials, but i use it alot, and i know i will just use it somewhere and forget to explain how i did it, so im explaining it to you now.  
+Here's what that selection method looks like:  
+
+[GIF]
+
+Now that we know how to select the geometry we want lets figure out what we can do with out selections.  
+
+First thing is Extruding.  
+Remember how Duplicating is a 2 in 1 operation? So it extruding, and it should be canceled in the same way.  
+To extrude some geometry just select whatever geometry you want to extrude and press **E**.  
+I think verbally explaining what extrude is supposed to do will just cause confusion, so here's a GIF of what extrude does:  
+No need to overthink it.  
+
+[GIF]
+
+Then very close to extruding is another operation called Inset.  
+What it doea is it offsets the edges of whatever faces you're insetting to the inside an equal distance.  
+To do an inset select faces you want to inset and press **I**.  
+Here's what that looks like:  
+
+[GIF]
+
+Then there's beveling.  
+In Blender this is a universal name for both a fillet and a chamfer.  
+To do a bevel you need to press **Ctrl+B**.
+It will work on edges or faces, but if you want to bevel vertices you need to press **Ctrl+Shift+B**.  
+By default you have a single segment bevel, which is essentially a chamfer.  
+If you want a fillet then after you press the shortcut for beveling you just **Scroll the Mousewheel Up** to increase the amount of segments. That will give you a rounded (filleted) edge.  
+Here's how beveling looks like:
+
+[GIF]
+
+**Delete,fill,loopcut,join to go** 
+
+** NOTE TO SELF: start this section with modeswitching, All demos on a torus! F2 ADDON!!!! Extrude inset bevel delete fill loopcut join**
