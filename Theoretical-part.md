@@ -366,36 +366,42 @@ And when Loopselecting vertices it is the rule as loopselecting edges.  Just cli
 
 Another way to select is Pick shortest path selection.  
 If you select a piece of geometry, then **Ctrl+select** some other piece of geometry, blender will select all the geometry between the two pieces that you have selected. 
-It will do that in using the shortest path from piece one to piece two.  
-Shortest path in this case doesnt mean anything related to distance, it means "least amount of pieces of geometry".  
+It will do that in using the shortest path from piece one to piece two.   
 Here's what that selection option looks like:  
 
-[GIF]
+![Pick shortest path GIF](https://user-images.githubusercontent.com/48511343/168119306-e8c2804e-ac15-4658-904e-c57e44995baf.gif)
 
 Another way to select is selecting a rectangular area on a grid of faces (polygons).
 To do that select a piece of geometry (usually a face) that should represent the first corner, and **Ctrl+Shift+select** the diagonally oposite corner to the one you have selected first.  
 That will select a rectangular area inside the two corners you've specified.  
 This is very rarely shown in tutorials, but i use it alot, and i know i will just use it somewhere and forget to explain how i did it, so im explaining it to you now.  
+In reality this is also the shortest path selection, except with the "Fill area" checkbox enabled.  
+It just happens to have a dedicated shortcut.  
 Here's what that selection method looks like:  
 
-[GIF]
+
+![Rectangle Select](https://user-images.githubusercontent.com/48511343/168120929-d9a8b735-939c-4e1d-be56-c3078dc6ad9a.gif)
+
 
 Now that we know how to select the geometry we want lets figure out what we can do with out selections.  
 
 First thing is Extruding.  
 Remember how Duplicating is a 2 in 1 operation? So it extruding, and it should be canceled in the same way.  
-To extrude some geometry just select whatever geometry you want to extrude and press **E**.  
+To extrude some geometry just select whatever geometry you want to extrude and press **E**, and then move your mouse to move the extrusion.  
+Leftclick to confirm the movement like usual.  
 I think verbally explaining what extrude is supposed to do will just cause confusion, so here's a GIF of what extrude does:  
 No need to overthink it.  
 
-[GIF]
+![Extrude GIF](https://user-images.githubusercontent.com/48511343/168122953-ec206355-5339-486b-884f-ad2765a090e5.gif)
 
-Then very close to extruding is another operation called Inset.  
+Another common operation is Insetting.  
 What it does is it offsets the edges of whatever faces you're insetting to the inside an equal distance.  
 To do an inset select faces you want to inset and press **I**.  
-Here's what that looks like:  
+If you want to inset individual faces of the selected region, like a rectangle selection for example, just press **I** a second time.  
+That toggles "Inset individual" on and off.  
+Here's what insetting looks like:  
 
-[GIF]
+![Inset GIF](https://user-images.githubusercontent.com/48511343/168123985-5efac850-c7d0-4f0d-8c67-7c86b02956f2.gif)
 
 Then there's beveling.  
 In Blender this is a universal name for both a fillet and a chamfer.  
@@ -405,10 +411,8 @@ By default you have a single segment bevel, which is essentially a chamfer.
 If you want a fillet then after you press the shortcut for beveling you just **Scroll the Mousewheel Up** to increase the amount of segments. That will give you a rounded (filleted) edge.  
 Here's how beveling looks like:
 
-[GIF]
-123\
-123\
-123\
+![Beveling GIF](https://user-images.githubusercontent.com/48511343/168124941-80f31fc4-d0ba-46ea-bf85-2013de1f5f33.gif)
+
 **Delete,fill,loopcut,join to go** 
 
 ** NOTE TO SELF: start this section with modeswitching, All demos on a torus! F2 ADDON!!!! Extrude inset bevel delete fill loopcut join**
