@@ -406,7 +406,9 @@ If you want a fillet then after you press the shortcut for beveling you just **S
 Here's how beveling looks like:
 
 [GIF]
-
+123\
+123\
+123\
 **Delete,fill,loopcut,join to go** 
 
 ** NOTE TO SELF: start this section with modeswitching, All demos on a torus! F2 ADDON!!!! Extrude inset bevel delete fill loopcut join**
