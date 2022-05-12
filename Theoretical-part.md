@@ -409,7 +409,7 @@ To do a bevel you need to press **Ctrl+B**.
 It will work on edges or faces, but if you want to bevel vertices you need to press **Ctrl+Shift+B**.  
 By default you have a single segment bevel, which is essentially a chamfer.  
 If you want a fillet then after you press the shortcut for beveling you just **Scroll the Mousewheel Up** to increase the amount of segments. That will give you a rounded (filleted) edge.  
-Here's how beveling looks like:
+Here's what beveling looks like:
 
 ![Beveling GIF](https://user-images.githubusercontent.com/48511343/168124941-80f31fc4-d0ba-46ea-bf85-2013de1f5f33.gif)
 
