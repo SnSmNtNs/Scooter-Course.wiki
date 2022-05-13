@@ -437,7 +437,7 @@ Here's what that looks like:
 ![Smart filling with F GIF](https://user-images.githubusercontent.com/48511343/168316454-9da89f0b-b3d7-4345-94e2-4021049d6ce4.gif)
 
 This functionality is polished and finalized in the F2 addon (I show how to enable it after showing what it can do).\
-It can do 2 things that Blender by default (vanilla Blender) can not:\
+It can do 2 things that Blender by default (vanilla Blender) can not:
 1. It can start filling faces with no initial direction.\
 in vanilla if you want to fill to the right, there has to be a face on the left, or blender wont understand which direction to fill in.\
 F2 Addon understands, its gonna fill in the direction of your mouse cursor.
