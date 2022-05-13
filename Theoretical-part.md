@@ -413,6 +413,41 @@ Here's what beveling looks like:
 
 ![Beveling GIF](https://user-images.githubusercontent.com/48511343/168124941-80f31fc4-d0ba-46ea-bf85-2013de1f5f33.gif)
 
+You can also delete any piece of geometry you want with **X**.\
+And now unlike objectmode you will get some choices, and not just a "please confirm" popup.
+
+[Screenshot delete menu]
+
+For now we just want 2 of those.\
+"Vertices" and "Faces".\
+Ofcourse feel free to explore the rest of them, but i will be explaining them as we need them.\
+Here's what deleting looks like:\
+
+[GIF]
+
+Now that we have deleted some faces lets fill them back in.\
+Select 4 (or however many you want) vertices and press **F**.\
+
+[Gif]
+
+You can also select 2 vertices and press **F** with (important) your over the general direction where you want the faces to be created.\
+This feature is pretty reliable, i wouldnt call it a gimick, i use it all te time.\
+Here's what that looks like:\
+
+[Gif]
+
+This functionality is polished and finalized in the F2 addon.\
+It can do 2 things that Blender by default (vanilla Blender) can not:\
+1. It can start filling faces with no initial direction.\
+2. It can create a face when just one vertex is selected.\
+Here are the demonstrations:\
+
+[GIF]
+[GIF]
+
+
+
+
 **Delete,fill,loopcut,join to go** 
 
 ** NOTE TO SELF: start this section with modeswitching, All demos on a torus! F2 ADDON!!!! Extrude inset bevel delete fill loopcut join**
