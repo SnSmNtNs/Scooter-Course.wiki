@@ -421,20 +421,18 @@ And now unlike objectmode you will get some choices, and not just a "please conf
 For now we just want 2 of those.\
 "Vertices" and "Faces".\
 Ofcourse feel free to explore the rest of them, but i will be explaining them as we need them.\
-Here's what deleting looks like:\
+Here's what deleting looks like:
 
 ![Deleting Gif](https://user-images.githubusercontent.com/48511343/168315849-cd59a723-531d-48ae-b1cd-6a378875b39b.gif)
 
 Now that we have deleted some faces lets fill them back in.\
-Select 4 (or however many you want to be filled in with a face) vertices and press **F**.\
-
+Select 4 (or however many you want to be filled in with a face) vertices and press **F**.
 
 ![4 vert fill with face Gif](https://user-images.githubusercontent.com/48511343/168316085-01c39fc7-17e3-4199-b980-b89d2dea62f2.gif)
 
-
 You can also select 2 vertices (or an edge, its technically the same thing) and press **F** repeatedly with (important) your over the general direction where you want the faces to be created.\
 This feature is pretty reliable, i wouldnt call it a gimmick, i use it all te time.\
-Here's what that looks like:\
+Here's what that looks like:
 
 ![Smart filling with F GIF](https://user-images.githubusercontent.com/48511343/168316454-9da89f0b-b3d7-4345-94e2-4021049d6ce4.gif)
 
@@ -446,9 +444,9 @@ F2 Addon understands, its gonna fill in the direction of your mouse cursor.\
 2. It can create a face when just one vertex is selected.\
 This one vanilla just can not do at all.\
 In the demonstration of this one i press **F** and that creates a face, it also allows me to right away move the vertex oposite to the one that was initially selected.\
-In the demonstration i just cancel that movement with **Rightclick**, to keep that vertex in place.\
+In the demonstration i just cancel that movement with **Rightclick**, to keep that vertex in place.
 
-Here are the demonstrations:\
+Here are the demonstrations:
 
 ![F2 fill direction Gif](https://user-images.githubusercontent.com/48511343/168317613-fef92e27-d31b-4a1e-a4dd-b685d18a7749.gif)
 ![F2 single vert selection face Gif](https://user-images.githubusercontent.com/48511343/168318096-e57d7f53-96df-41ff-8b8a-7023e6fd545e.gif)
