@@ -445,6 +445,8 @@ in vanilla if you want to fill to the right, there has to be a face on the left,
 F2 Addon understands, its gonna fill in the direction of your mouse cursor.\
 2. It can create a face when just one vertex is selected.\
 This one vanilla just can not do at all.\
+In the demonstration of this one i press **F** and that creates a face, it also allows me to right away move the vertex oposite to the one that was initially selected.\
+In the demonstration i just cancel that movement with **Rightclick**, to keep that vertex in place.\
 
 Here are the demonstrations:\
 
@@ -452,7 +454,7 @@ Here are the demonstrations:\
 ![F2 single vert selection face Gif](https://user-images.githubusercontent.com/48511343/168318096-e57d7f53-96df-41ff-8b8a-7023e6fd545e.gif)
 
 
-**HOW TO ENABLE F2**
+**HOW TO ENABLE F2**\
 **GRIDFILL**\
 **fill,loopcut,join to go** \
 ** NOTE TO SELF: start this section with modeswitching, All demos on a torus! F2 ADDON!!!! Extrude inset bevel delete fill loopcut join**
