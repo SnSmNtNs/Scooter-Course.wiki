@@ -440,7 +440,8 @@ This functionality is polished and finalized in the F2 addon (I show how to enab
 It can do 2 things that Blender by default (vanilla Blender) can not:\
 1. It can start filling faces with no initial direction.\
 in vanilla if you want to fill to the right, there has to be a face on the left, or blender wont understand which direction to fill in.\
-F2 Addon understands, its gonna fill in the direction of your mouse cursor.\
+F2 Addon understands, its gonna fill in the direction of your mouse cursor.
+
 2. It can create a face when just one vertex is selected.\
 This one vanilla just can not do at all.\
 In the demonstration of this one i press **F** and that creates a face, it also allows me to right away move the vertex oposite to the one that was initially selected.\
