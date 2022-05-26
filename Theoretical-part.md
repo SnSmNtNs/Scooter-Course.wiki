@@ -222,7 +222,7 @@ To duplicate an object you select it and Press **Shift+D**.
 
 Which does 2 things:  
 1. It first copy/pastes (Duplicates) your object exactly where it was, so you have 2 objects one inside another.  
-2. And then itinstantly puts you in the Move mode.  
+2. And then instantly puts you in the Move mode.  
 
 All with one shortcut. So now if you move your mouse the duplicate will move with it, like it would with our regular **G** shortcut. You can press **X**, **Y**, **Z**, **Shift+X**, **Shift+Y** and **Shift+Z** like usual too.  
 Lets try duplicating our cube and moving it straight up on the Z right away.  
